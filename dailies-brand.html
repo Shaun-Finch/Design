@@ -19,7 +19,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap">
 
 <script>if(/[?&]embed\b/.test(location.search))document.documentElement.classList.add('embed')</script>
 <style>
@@ -44,7 +44,7 @@ body{
   background-image:radial-gradient(rgba(0,0,0,.085) 1px, transparent 1px);
   background-size:22px 22px;
   color:var(--ink);
-  font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
   font-size:1.0625rem;
   line-height:1.6;
   overflow-wrap:break-word;
@@ -156,7 +156,14 @@ html.embed .hb{border-radius:0}
 /* header: same as the homepage (square contact button) */
 .nav .cta{background:#2A2A2F;color:#fff;border-radius:0}
 .nav .cta:hover{background:#3A3A40}
-.brand,.nav a,.nav .cta{font-weight:300}
+
+/* typeface: Geist. Titles bold, tile headings medium, everything else regular; Geist Mono for labels and code */
+body{font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400}
+h1,h1.display,.pagehead h1,.section-head h2,.foot h2{font-weight:700;letter-spacing:-.04em}
+.piece-body h3,.motionbody h3,.brandbody h3,.subhead{font-weight:500;letter-spacing:-.02em}
+.brand,.nav a,.nav a[aria-current="page"],.nav .cta,.btn,.framecta,.frame.awaiting b,.wipbadge,.maphint,.backlink,dl.spec dt,dl.spec dd,.pwo b,.bs-arrow,.tags li{font-weight:400}
+em,i,cite{font-weight:400}
+code,kbd,pre,.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
 </style>
 </head>
 <body>

@@ -41,7 +41,7 @@ body{
   background-image:radial-gradient(rgba(0,0,0,.085) 1px, transparent 1px);
   background-size:22px 22px;
   color:var(--ink);
-  font-family:Helvetica,"Helvetica Neue",Arial,sans-serif;
+  font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
   font-weight:300;
   font-size:1.0625rem;
   line-height:1.6;
@@ -195,8 +195,8 @@ figure.piece.wide .piece-body h3{font-size:clamp(1.35rem,2.4vw,1.75rem);letter-s
 .bs-prev{left:.5rem}.bs-next{right:.5rem}
 @media (prefers-reduced-motion:reduce){.bs-item{transition:none}}
 .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.mapsvg .riv{font:600 2.6px Helvetica,"Helvetica Neue",Arial,sans-serif;fill:#2f5b7a;letter-spacing:.3px}
-.mapsvg .north text{font:700 3px Helvetica,"Helvetica Neue",Arial,sans-serif;fill:#6b6c74}
+.mapsvg .riv{font:600 2.6px "Geist",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#2f5b7a;letter-spacing:.3px}
+.mapsvg .north text{font:700 3px "Geist",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#6b6c74}
 .mapsvg .route{animation:dash 6s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-32}}
 .pin{cursor:pointer;outline:none}
@@ -206,7 +206,7 @@ figure.piece.wide .piece-body h3{font-size:clamp(1.35rem,2.4vw,1.75rem);letter-s
 @keyframes ping{0%{transform:scale(1);opacity:.9}80%,100%{transform:scale(3.4);opacity:0}}
 .pin .lab{opacity:0;transform:translateY(1.5px);transition:opacity .18s,transform .18s;pointer-events:none}
 .pin .lab rect{fill:#fff}
-.pin .lab text{font:700 3.3px Helvetica,"Helvetica Neue",Arial,sans-serif;fill:#0E0E10;text-anchor:middle}
+.pin .lab text{font:700 3.3px "Geist",system-ui,-apple-system,"Segoe UI",sans-serif;fill:#0E0E10;text-anchor:middle}
 .pin:hover .lab,.pin:focus .lab,.pin:focus-visible .lab{opacity:1;transform:none}
 .pin:hover .dot,.pin:focus .dot{r:2.3}
 .wipbadge{position:absolute;left:.8rem;top:.8rem;background:var(--accent);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;pointer-events:none}
@@ -304,7 +304,7 @@ figure.piece.motionfull .frame video{position:absolute;inset:0;width:100%;height
 .btn.accent{border-radius:0;color:#FFFFFF;background:#21000A;border:1px solid #21000A;box-shadow:0 1px 2px rgba(16,16,40,.06)}
 .btn.accent:hover{color:#FFFFFF;background:#3A0613;border-color:#3A0613}
 
-/* Type: Helvetica throughout. Titles bold, tile headings regular, everything else light (light oblique for italics). */
+/* Type (superseded below by the Geist block): titles bold, tile headings regular, everything else light. */
 h1.display,.section-head h2,.foot h2,.pagehead h1{font-weight:700}
 .piece-body h3,.brandbody h3,.subhead{font-weight:400}
 .brand,.nav a,.nav a[aria-current="page"],.nav .cta,.btn,.framecta,.frame.awaiting b,.wipbadge,.maphint,.backlink,dl.spec dd,.pwo b,.bs-arrow,.tags li{font-weight:300}
@@ -323,7 +323,18 @@ h1.display,.hero.tight h1.display{margin-left:0;margin-right:0}
 .ytfacade:hover .ytplay,.ytfacade:focus-visible .ytplay{transform:scale(1.08);background:#F0562A}
 figure.piece.wide .frame.hframe.vertical{background:#000}
 #more-work{padding-top:0}
+
+/* typeface: Geist. Titles bold, tile headings medium, everything else regular; Geist Mono for labels and code */
+body{font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400}
+h1,h1.display,.pagehead h1,.section-head h2,.foot h2{font-weight:700;letter-spacing:-.04em}
+.piece-body h3,.motionbody h3,.brandbody h3,.subhead{font-weight:500;letter-spacing:-.02em}
+.brand,.nav a,.nav a[aria-current="page"],.nav .cta,.btn,.framecta,.frame.awaiting b,.wipbadge,.maphint,.backlink,dl.spec dt,dl.spec dd,.pwo b,.bs-arrow,.tags li{font-weight:400}
+em,i,cite{font-weight:400}
+code,kbd,pre,.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -425,7 +436,7 @@ figure.piece.wide .frame.hframe.vertical{background:#000}
         <figure class="piece">
           <div class="frame">
             <a class="framelink" href="https://swarm-ai.cloud/" aria-label="Open Swarm, my agent apps dashboard">
-              <svg class="xthumb swthumb" aria-hidden="true" focusable="false" viewBox="0 -48 800 498" preserveAspectRatio="xMidYMid meet" style="background:#151414" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace">
+              <svg class="xthumb swthumb" aria-hidden="true" focusable="false" viewBox="0 -48 800 498" preserveAspectRatio="xMidYMid meet" style="background:#151414" xmlns="http://www.w3.org/2000/svg" font-family="'Geist Mono',ui-monospace,Menlo,Consolas,monospace">
                 <rect y="-48" width="800" height="498" fill="#151414"/>
                 <g transform="translate(18 -40) scale(0.650)"><rect width="40" height="40" rx="11" fill="#A6E35A"/><g stroke="#151414" stroke-width="2" opacity=".55"><path d="M20 20L20.0 9.0"/><path d="M20 20L29.5 14.5"/><path d="M20 20L29.5 25.5"/><path d="M20 20L20.0 31.0"/><path d="M20 20L10.5 25.5"/><path d="M20 20L10.5 14.5"/></g><g fill="#151414"><circle cx="20.0" cy="9.0" r="3.4"/><circle cx="29.5" cy="14.5" r="3.4"/><circle cx="29.5" cy="25.5" r="3.4"/><circle cx="20.0" cy="31.0" r="3.4"/><circle cx="10.5" cy="25.5" r="3.4"/><circle cx="10.5" cy="14.5" r="3.4"/><circle cx="20" cy="20" r="5"/></g><circle cx="20" cy="20" r="1.8" fill="#A6E35A"/></g>
                 <text x="54" y="-22" font-size="13" font-weight="700" letter-spacing="2" fill="#A6E35A">SWARM</text><text x="110" y="-22" font-size="9" letter-spacing="1.5" fill="#615c58">/ AGENT APPS</text>
