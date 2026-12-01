@@ -19,7 +19,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap">
 
 <style>
 :root{
@@ -44,7 +44,7 @@ body{
   background-image:radial-gradient(rgba(0,0,0,.085) 1px, transparent 1px);
   background-size:22px 22px;
   color:var(--ink);
-  font-family:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
   font-size:1.0625rem;
   line-height:1.6;
   overflow-wrap:break-word;
@@ -187,8 +187,8 @@ figure.piece.wide .piece-body h3{font-size:clamp(1.35rem,2.4vw,1.75rem);letter-s
 .bookembed{margin-bottom:clamp(1.5rem,3vw,2rem);background:#0d0d12;border:1px solid rgba(255,255,255,.07);line-height:0}
 .bookembed iframe{display:block;width:100%;height:clamp(380px,46vw,580px);border:0;background:#0d0d12}
 .mapsvg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.mapsvg .riv{font:600 2.6px Figtree,system-ui,sans-serif;fill:#2f5b7a;letter-spacing:.3px}
-.mapsvg .north text{font:700 3px Figtree,system-ui,sans-serif;fill:#6b6c74}
+.mapsvg .riv{font:600 2.6px Geist,system-ui,sans-serif;fill:#2f5b7a;letter-spacing:.3px}
+.mapsvg .north text{font:700 3px Geist,system-ui,sans-serif;fill:#6b6c74}
 .mapsvg .route{animation:dash 6s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-32}}
 .pin{cursor:pointer;outline:none}
@@ -198,7 +198,7 @@ figure.piece.wide .piece-body h3{font-size:clamp(1.35rem,2.4vw,1.75rem);letter-s
 @keyframes ping{0%{transform:scale(1);opacity:.9}80%,100%{transform:scale(3.4);opacity:0}}
 .pin .lab{opacity:0;transform:translateY(1.5px);transition:opacity .18s,transform .18s;pointer-events:none}
 .pin .lab rect{fill:#fff}
-.pin .lab text{font:700 3.3px Figtree,system-ui,sans-serif;fill:#0E0E10;text-anchor:middle}
+.pin .lab text{font:700 3.3px Geist,system-ui,sans-serif;fill:#0E0E10;text-anchor:middle}
 .pin:hover .lab,.pin:focus .lab,.pin:focus-visible .lab{opacity:1;transform:none}
 .pin:hover .dot,.pin:focus .dot{r:2.3}
 .wipbadge{position:absolute;left:.8rem;top:.8rem;background:var(--accent);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;pointer-events:none}
@@ -225,12 +225,12 @@ figure.piece.blankslot .frame{background:#000;border:1px solid rgba(255,255,255,
 
 /* AI agents page */
 .toc{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.6rem}
-.toc a{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.78rem;text-decoration:none;color:var(--mute);border:1px solid var(--line);padding:.4rem .75rem}
+.toc a{font-family:"Geist Mono",ui-monospace,monospace;font-size:.78rem;text-decoration:none;color:var(--mute);border:1px solid var(--line);padding:.4rem .75rem}
 .toc a:hover,.toc a:focus-visible{color:var(--ink);border-color:var(--accent)}
 .topic{border-top:1px solid var(--line);padding-block:clamp(2.25rem,5vw,3.75rem)}
 .topic .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
 @media (max-width:56rem){.topic .in{grid-template-columns:minmax(0,1fr)}}
-.topic .num{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin:0 0 .9rem}
+.topic .num{font-family:"Geist Mono",ui-monospace,monospace;font-size:.78rem;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;margin:0 0 .9rem}
 .topic h2{font-weight:800;font-size:clamp(1.7rem,3.8vw,2.7rem);line-height:1.02;letter-spacing:-.04em;margin:0 0 1rem;max-width:20ch}
 .topic p{margin:0 0 1rem;color:var(--mute);max-width:54ch}
 .topic p b{color:var(--ink);font-weight:600}
@@ -239,9 +239,9 @@ figure.piece.blankslot .frame{background:#000;border:1px solid rgba(255,255,255,
 .how li::before{content:"";position:absolute;left:0;top:.6em;width:.5rem;height:2px;background:var(--accent)}
 .diagram{background:var(--surface);border:1px solid var(--line);padding:clamp(.75rem,2vw,1.25rem)}
 .diagram svg{display:block;width:100%;height:auto}
-.diagram figcaption{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.72rem;color:var(--mute);margin-top:.6rem}
+.diagram figcaption{font-family:"Geist Mono",ui-monospace,monospace;font-size:.72rem;color:var(--mute);margin-top:.6rem}
 .tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
-.tools span{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.78rem;border:1px solid var(--line);padding:.35rem .7rem;color:var(--ink)}
+.tools span{font-family:"Geist Mono",ui-monospace,monospace;font-size:.78rem;border:1px solid var(--line);padding:.35rem .7rem;color:var(--ink)}
 .closing{border-top:1px solid var(--line);padding-block:clamp(2.5rem,5vw,4rem)}
 .closing h2{font-weight:800;font-size:clamp(1.7rem,3.8vw,2.7rem);line-height:1.02;letter-spacing:-.04em;margin:0 0 1rem;max-width:22ch}
 .closing p{color:var(--mute);max-width:56ch;margin:0}
@@ -249,18 +249,25 @@ figure.piece.blankslot .frame{background:#000;border:1px solid rgba(255,255,255,
 @keyframes agpulse{50%{opacity:.35}}
 
 .wrap.narrow > *{max-width:46rem}
-.topic code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.88em;background:var(--surface);padding:.1rem .35rem;border-radius:6px}
+.topic code{font-family:"Geist Mono",ui-monospace,monospace;font-size:.88em;background:var(--surface);padding:.1rem .35rem;border-radius:6px}
 .topic a{color:var(--ink);text-underline-offset:3px}
 .steps{margin:1rem 0 0;padding-left:1.3rem;display:grid;gap:.5rem;color:var(--mute);max-width:46ch}
-.steps li::marker{color:var(--accent);font-family:"JetBrains Mono",ui-monospace,monospace}
-.todo{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.85rem;color:var(--accent)!important;margin-top:1.2rem!important}
+.steps li::marker{color:var(--accent);font-family:"Geist Mono",ui-monospace,monospace}
+.todo{font-family:"Geist Mono",ui-monospace,monospace;font-size:.85rem;color:var(--accent)!important;margin-top:1.2rem!important}
 .diagram{border-radius:14px}
 .closing h2{max-width:24ch}
 
 /* header: same as the homepage (square contact button) */
 .nav .cta{background:#2A2A2F;color:#fff;border-radius:0}
 .nav .cta:hover{background:#3A3A40}
-.brand,.nav a,.nav .cta{font-weight:300}
+
+/* typeface: Geist. Titles bold, tile headings medium, everything else regular; Geist Mono for labels and code */
+body{font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400}
+h1,h1.display,.pagehead h1,.section-head h2,.foot h2{font-weight:700;letter-spacing:-.04em}
+.piece-body h3,.motionbody h3,.brandbody h3,.subhead{font-weight:500;letter-spacing:-.02em}
+.brand,.nav a,.nav a[aria-current="page"],.nav .cta,.btn,.framecta,.frame.awaiting b,.wipbadge,.maphint,.backlink,dl.spec dt,dl.spec dd,.pwo b,.bs-arrow,.tags li{font-weight:400}
+em,i,cite{font-weight:400}
+code,kbd,pre,.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
 </style>
 </head>
 <body>
@@ -327,7 +334,7 @@ figure.piece.blankslot .frame{background:#000;border:1px solid rgba(255,255,255,
         </ol>
       </div>
       <figure class="diagram">
-        <svg viewBox="0 0 620 300" role="img" aria-labelledby="loopT" font-family="JetBrains Mono, ui-monospace, monospace">
+        <svg viewBox="0 0 620 300" role="img" aria-labelledby="loopT" font-family="Geist Mono, ui-monospace, monospace">
           <title id="loopT">The loop: I give a goal, Claude makes changes on a branch, runs checks, fixes issues, opens a pull request with a summary, and I review and merge. Then the next goal starts.</title>
           <defs><marker id="la" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6A6A74"/></marker></defs>
           <g font-size="12" text-anchor="middle">
