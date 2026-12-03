@@ -347,8 +347,7 @@ code,kbd,pre,.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,mo
 @keyframes msdraw{to{stroke-dashoffset:0}}
 @media (prefers-reduced-motion:reduce){.ms-arrow .draw{stroke-dashoffset:0;animation:none}}
 @media (max-width:56rem){.ms-arrow{display:none}}
-.frame.mcpair{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#000}
-.frame.mcpair video{display:block;width:100%;height:100%;min-height:0;object-fit:contain;background:#000}
+.frame img.mcthumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -447,21 +446,15 @@ code,kbd,pre,.mono{font-family:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,mo
     </div>
   </section>
 
-  <section class="section" id="more-work" aria-label="Tools I've built with AI">
+  <section class="section" id="more-work" aria-label="More work">
     <div class="wrap">
-      <div class="section-head" style="max-width:none">
-        <h2>Tools I&rsquo;ve built with AI</h2>
-      </div>
       <div class="featured">
 
         <figure class="piece">
-          <div class="frame mcpair">
-            <video controls preload="metadata" playsinline poster="work/mercurial-black-volt-ad.jpg" aria-label="Mercurial ad, black and volt green colourway">
-              <source src="work/mercurial-black-volt-ad.mp4" type="video/mp4">
-            </video>
-            <video controls preload="metadata" playsinline poster="work/mercurial-orange-ad.jpg" aria-label="Mercurial ad, orange colourway">
-              <source src="work/mercurial-orange-ad.mp4" type="video/mp4">
-            </video>
+          <div class="frame">
+            <a class="framelink" href="mercurial-colourways.html" aria-label="Open the Mercurial colourway case study">
+              <img class="mcthumb" src="work/mercurial-thumb.jpg" width="1600" height="900" loading="lazy" alt="Photo of the orange football boot held on artificial grass, showing its silver Swoosh, orange laces and ATOMKNIT text.">
+            </a>
           </div>
           <div class="piece-body">
             <h3><a class="plainlink" href="mercurial-colourways.html">Batch creation (Colorways) &mdash; Mercurial 9 sec ad variations</a></h3>
